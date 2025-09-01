@@ -1,0 +1,224 @@
+/* -------------------------------------------------- */
+/* General Page Styles */
+/* -------------------------------------------------- */
+* {
+  box-sizing: border-box; /* ✅ prevent overflow issues */
+}
+
+body {
+  margin: 0;
+  font-family: 'Outfit', sans-serif;
+  background: linear-gradient(to right, #0A2239, #1A4F7B);
+  color: white;
+  overflow-x: hidden; /* ✅ no horizontal scrollbars */
+}
+
+img, video {
+  max-width: 100%; /* ✅ no overhang */
+  height: auto;
+  display: block;
+}
+
+/* -------------------------------------------------- */
+/* Navbar */
+/* -------------------------------------------------- */
+#navbar_cont {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 30px;
+  background: linear-gradient(to right, #0A2239, #1A4F7B);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+#sun_logo {
+  height: 70px;
+  width: auto;
+}
+
+#navbar_text_main {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar_text a {
+  font-size: 18px;
+  text-decoration: none;
+  color: white;
+  transition: color 0.2s ease;
+}
+
+.navbar_text a:hover {
+  color: #FFD700;
+}
+
+#right_logo {
+  height: 70px;
+  width: auto;
+}
+
+/* -------------------------------------------------- */
+/* Tickets Section */
+/* -------------------------------------------------- */
+#tickets_section {
+  background: url('Photos/Metricon.jpg') center/cover no-repeat;
+  min-height: 100vh;
+  padding: 160px 20px 80px; /* pushes below navbar */
+  text-align: center;
+  position: relative;
+  color: #fff;
+}
+
+/* Overlay for readability */
+#tickets_section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 20, 40, 0.65);
+  z-index: 0;
+}
+
+#tickets_section h2,
+#tickets_section p {
+  position: relative;
+  z-index: 1;
+}
+
+#tickets_section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+#tickets_section p {
+  font-size: 1.1rem;
+  margin-bottom: 32px;
+}
+
+/* Ticket form card */
+.ticket_container {
+  background: #ffffff;
+  color: #0A2239;
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 700px;
+  margin: 0 auto;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  position: relative;
+  z-index: 1;
+  text-align: left;
+  overflow: hidden; /* ✅ force content inside */
+}
+
+/* Form layout */
+.ticket_form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field-row {
+  display: flex;
+  flex-wrap: wrap; /* ✅ prevents overlap */
+  gap: 20px;
+}
+
+.field-group {
+  flex: 1;
+  min-width: 200px;
+}
+
+.field-group.small {
+  max-width: 150px;
+}
+
+.ticket_form label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.ticket_form select,
+.ticket_form input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* Price display */
+#price_display {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 10px 0 20px;
+  color: #0A2239;
+}
+
+/* Primary button */
+.tickets_btn {
+  display: block;
+  background: #E63946;
+  color: #fff;
+  border: none;
+  padding: 14px 20px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  width: 100%;
+  text-align: center;
+}
+
+.tickets_btn:hover {
+  background: #c62833;
+}
+
+/* Secondary button (Back to Home) */
+.ticket-secondary {
+  display: block;
+  text-align: center;
+  background: #0A2239;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+  width: 100%;
+  box-sizing: border-box; /* ✅ fits inside */
+}
+
+.ticket-secondary:hover {
+  background: #16385d;
+}
+
+/* -------------------------------------------------- */
+/* Footer */
+/* -------------------------------------------------- */
+#footer {
+  width: 100%;
+  background-color: #0A2239;
+  color: white;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.footer_container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 50px;
+}
+
+#footer a {
+  color: #FFD700;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+#footer a:hover {
+  color: #e6c200;
+}
